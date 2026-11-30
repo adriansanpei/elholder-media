@@ -36,5 +36,5 @@ Si la Fed sube tasas y la economía se frena, podría tener que echarse para atr
 • La historia da contexto, no garantías.
 No es asesoría financiera.
 
-11/ Basado en el análisis de @bravosresearch, con datos de la CME, la Fed y CoinGecko, explicado a la El Holder.
+11/ Basado en el análisis de @bravosresearch, con datos de la CME, la Fed y CoinGecko.
 Si te sirvió, síguenos para entender a dónde se mueve el dinero. El newsletter gratis está en el perfil.
