@@ -1,0 +1,745 @@
+273.6|274.2|Hola, hola.
+275.5|276.4|Hello, hello.
+276.8|279.2|Me escuchan aquí, Adrián, detrás de
+280.1|283.5|del Space, estoy aquí como el Holder, pero voy a hablar de mi personal.
+283.7|284.9|Me escuchan. Sí.
+286.2|288.3|Hola, hola. ¿Qué tal, Moni? Hola, Ben.
+288.5|290.5|¿Qué tal? ¿Cómo estás? Hablas español, amigo.
+291.1|291.8|Sí, claro, claro.
+294.0|295.0|Ah, perfecto.
+295.7|299.0|Teníamos preparado este Space para hablarlo todo en inglés,
+299.6|303.6|pero no sé cómo te sientas, este, en español.
+304.0|305.1|No, eso es perfecto en español.
+305.4|307.7|Sí, sí, perfecto en español, sin problema.
+307.9|309.9|A ver, yo viví en Barcelona como 16 años,
+310.0|312.7|entonces ya tengo bastante dominado español.
+314.0|316.3|Buenísima, de hecho, tienes el acento español, justamente.
+316.9|317.9|Exacto, exacto.
+318.4|320.2|Joder, tío, buenísima.
+320.5|321.2|La leche.
+322.0|323.0|La leche.
+323.6|325.3|A todo el gas, a darle, entonces.
+326.0|326.6|Exacto.
+327.3|329.3|Bueno, este, vamos a comenzar.
+329.5|335.5|También aquí nos acompaña Isra, que es mi otro co-founder que está detrás del Holder.
+335.9|340.7|El Holder es un proyecto, es una compañía de medios, cripto y mercados financieros.
+341.1|342.2|No sé si quiera saludar, Isra.
+343.1|343.7|Si andas por ahí.
+344.2|345.2|Ya ha visto su mano ahí.
+346.4|347.1|Ah, ya, ya lo.
+347.6|348.8|Un gusto, Ben.
+349.1|350.1|Un gusto aquí, este.
+350.7|354.3|Que bueno, que estás aquí en nuestro espacio y pues encantado de hablar
+354.3|356.2|de DeFi y tu nuevo proyecto.
+356.8|361.2|Gracias, encantado de estar aquí y compartir con vosotros.
+362.8|367.6|Buenísima, pues muchas gracias también a ella, Moni, que nos conectó y también
+367.6|369.8|saludar aquí a la gente que nos anda escuchando.
+370.4|372.9|Este, Ben, tú vienes desde
+373.6|376.4|estás en Nueva York, de dónde nos, de dónde nos estás?
+376.8|381.3|La semana pasada sí, estuve en Nuevo York y luego Palm Beach,
+381.3|385.4|está en Florida, un poco norte de Miami y llegué a Londres el viernes.
+385.6|387.3|Pero mi base es Londres.
+390.2|391.1|OK, buenísima.
+391.6|394.8|Y dices que estuviste viviendo en España.
+395.2|398.9|Tú llegaste a cripto, estuviste trabajando en algún cripto ya o?
+399.5|401.2|No, a ver, yo viví en España y
+401.2|403.9|siempre he tenido mis propias empresas, siempre he montado
+404.6|409.5|varios negocios, incluso soy profesor en una universidad de Madrid,
+409.5|414.9|en marketing y yo he venido aquí porque me encantó el proyecto y quería
+414.9|419.8|formar parte del equipo principal y desde abril ya llevo en el proyecto.
+420.2|423.6|No soy del mundo de cripto, no soy del mundo de web 3,
+424.1|427.6|pero lo estoy aprendiendo rapidísimo, como he hecho siempre con el negocio
+427.6|434.2|que me he metido y veo que es un mundo extraordinario con muchos
+434.2|439.6|aficionados y mucha gente como muy early adopter como primeros a productos nuevos.
+440.3|442.0|Y aquí estoy como teniendo muchas
+442.0|449.9|conversaciones con varias personas que que empujan todo este mundo de web 3 y cripto.
+452.7|453.6|Buenísima, de hecho,
+454.5|458.7|ahora que mencionas que en cripto hay mucho early adopting,
+459.6|462.6|también estuve viendo que estás muy involucrado en todo lo de AI.
+463.2|467.4|Bueno, todos los criptobros ahorita hay mucha rotación,
+467.6|472.1|hay como mucho piboteo a todo lo que es narrativa de AI y muchos lo están adoptando.
+472.4|473.9|Entonces, sí, justamente.
+474.6|480.7|Yo llevo como ya tres años como profesor en la universidad de Madrid.
+480.9|483.3|Business School, que es uno de los mejores en Europa,
+484.6|488.1|enseñando estudiantes de master sobre marketing usando la IA.
+489.1|491.8|Entonces es una cosa que hago como una vez al año.
+491.8|497.1|En noviembre de diciembre hago un curso de seis a ocho sesiones cada año.
+498.0|499.8|Y es una cosa que a mí me encanta.
+500.0|505.7|Cada día estoy con con más cosas de la IA y veo que te da como mucho más
+505.7|510.4|productividad, mucho más creatividad y es espectacular lo que está pasando en este mundo.
+512.1|517.3|Buen, y hablas que das clases sobre marketing ponía y justo quería preguntarte
+517.3|522.4|cómo introduces al norming que en el mundo cripto pues es esta gente que no
+523.0|526.6|pues y que no está familiarizado con cripto y desconfianza o no lo conocen.
+526.9|532.3|Cómo es que tú presentas a toda esta gente la autocustodia?
+532.4|537.0|Por ejemplo, lo que pasa en Paraguay es un claro ejemplo de lo que me acaba de pasar
+537.0|539.1|allá, pero ha pasado en muchos otros lados.
+539.4|543.8|Pero cómo introduces a la gente normal esto de la de la autocustodia?
+543.9|547.0|Yo, por ejemplo, yo creo contenido y la forma en lo que lo he
+547.0|551.2|explicado y veo que la gente lo cacha un poco rápido, pero no es tal cual.
+551.3|554.8|Y pues es que es como tener dinero en efectivo, pero en internet, no?
+555.0|559.2|Realmente es como tú lo tienes bajo tu cochón, nadie te lo te lo puede quitar
+559.2|561.3|y puedes hacer este transferencia en efectivo.
+561.4|567.2|Pero no sé tú como pues y como le dices al norming que sobre autocustodia?
+567.5|570.7|Sí, pues yo yo soy este puente, no?
+570.8|573.6|Yo soy el puente entre web dos y web tres.
+573.6|577.3|Entonces yo he estado siempre con muchas aplicaciones de fintech.
+577.4|580.0|Yo soy el cliente de Revolute, yo soy el cliente de The Wise.
+580.2|584.3|Yo siempre he usado todas esas aplicaciones que eran como primera mercado.
+584.9|588.8|Entonces para mí ahora es bueno, tú pones referencia a Paraguay,
+588.9|592.4|por ejemplo, esto es una cosa que ha pasado en el pasado también.
+592.6|597.0|Yo soy de Isla de Man y en 1985 se cayó el banco de Isla de Man
+597.0|601.5|y mis padres tuvieron que moverse a Londres para empezar la vida nueva
+601.5|607.1|porque perdieron todo su dinero y yo soy como aquí en D5.com.
+607.9|612.5|Y como explicamos el autocustodia es que el dinero es tuyo primero.
+613.0|617.3|El dinero no está en un banco que se puede hackear igual que pasó hace
+617.9|622.5|unas semanas con con otros marcas en este espacio.
+623.1|625.8|Pero es tu dinero que tú puedes controlar.
+626.2|628.8|Sí que hay hay una cosa que la gente
+628.8|633.9|de quintas puede no acceder o perder su contraseña o cosas así.
+634.1|640.3|Pero al final tu dinero se queda en tu propio wallet y tú tienes control total
+640.3|644.6|y no hay como un institución atrás que puede caer y cae todo.
+654.6|659.0|Y con respecto a las otras Wilds Bend porque
+659.7|662.9|digo creo yo y siempre hemos dicho bueno,
+662.9|667.6|yo estoy en cripto desde hace bastante tiempo y siempre hemos creído o digo
+667.6|671.6|mínimo ya hemos ocho años diciendo desde que yo entré que cripto se va a hacer
+671.6|676.3|mainstream y todo mundo va a usarlo cuando sea fácil usar cripto.
+676.6|680.1|Y ahorita pues lo más fácil para usar cripto pues es un exchange.
+680.4|682.4|El principal caso de uso sigue siendo el trading.
+682.7|687.6|Pero más allá de eso, por ejemplo, si yo quiero o a la gente le puede decir hoy
+687.6|691.2|es que créate una cuenta en este exchange compra si vende es cripto.
+691.2|696.1|Fácil es para la gente es muy no es nada muy raro porque creas una cuenta
+696.9|698.8|en una aplicación y ya está.
+698.9|701.7|Dejas tus datos o esas transferencias y listo.
+702.0|705.4|Pero una wallet tradicional pues a ver,
+705.5|710.6|tú abres una wallet de inicio te llega una frase semilla de tienes que anotarla,
+711.0|715.6|tienes que cuidarla, tienes que tener mucho cuidado con cada transacción y con
+715.6|717.8|todo lo que firmas en una wallet.
+717.9|723.2|Además de que cuando quieres hacer una transferencia existe esto del error
+723.2|727.8|humano, no que o no pones la dirección bien o existe también estos scammers que
+728.5|732.7|replican wallets parecidas a las que tú has usado antes que le ponen el mismo inicio,
+733.1|737.9|el mismo final y así hay muchos ataques de esa forma.
+738.1|740.1|Mira, es una wallet conocida.
+740.5|744.5|Entonces veo que ustedes lo que están buscando que a mí lo que más me llamo
+744.5|750.1|la atención es como el hecho de que yo se lo voy a mandar a Ben Walker o se
+750.1|754.4|lo voy a mandar a Adrián Sampa y no algo así es lo que ustedes traen.
+754.5|757.2|Sí, sí, aquí aquí es el clave.
+757.3|763.5|Primero tenemos el dominio de oro, no defi.com es el dominio de defi.
+763.6|769.2|No hay mejor que esto y es un dominio que ya llevamos unos años con ello
+769.9|774.4|buscando el proyecto perfecto o esperando el momento perfecto para lanzar un producto así.
+774.4|778.2|Entonces a nivel de mandar dinero a un
+779.1|783.8|alfa numérica a un código de cuarenta y dos, cuarenta y tres, cuarenta y cuatro
+783.8|786.8|cifras aquí no existe.
+787.2|792.9|Tú puedes mandar como tú dices Ben Walker punto defi.com o Ben's room punto defi.com
+792.9|797.2|y tú sabes con tu historial que no tienes que poner etiquetas extras ni nada así.
+797.4|799.8|Tú sabes de tu historial a quién lo has mandado.
+799.8|805.4|Entonces si tú estás mandando dinero reglamente a padres o a hijos o amigos
+805.4|810.8|compartiendo compartiendo las cuentas de de restaurantes,
+811.0|813.5|tú sabes exactamente a quién se lo mandas.
+813.8|819.4|Entonces ahí quitamos todo ese problema de wallets y nosotros llevamos toda la
+819.4|825.6|tecnología atrás que conecta los nombres igual como un dominio de una página web.
+825.6|831.0|No que si tú pones go daddy punto com esto va a una dirección IP,
+831.3|833.4|pero tú no sabes del IP porque hay unos servidores
+833.4|835.0|detrás que va mandando esto.
+835.4|839.6|Nosotros hemos aplicado esta tecnología detrás de de 5 punto com para que todo
+839.6|844.0|mundo pueda tener su nombre de usuario para mandar esto para evitar estos problemas.
+848.2|851.5|Justo le había comentado a Israel este Ben.
+853.2|856.3|El dominio que ustedes tienen o defi.com es genial.
+856.3|858.5|O sea, increíble que lo estuvieron
+858.5|862.6|holdeando por por bastante tiempo para decir, ok, ya tenemos el producto.
+862.9|866.8|Vamos a usar ahora sí nuestro gran dominio, no del dominio estrella,
+866.8|873.4|porque es o sea, defi es además de que son 4 letras y es una de las palabras más
+873.4|877.4|usadas en cripto, eso creo que les da un etch muy, muy bueno.
+878.1|880.0|Y pues bueno, hablando del producto,
+880.0|886.0|Ben, sabemos que ahorita están waitlist que todavía no no hay un launch.
+886.1|891.1|No sé si ya ya hubo un launch en otras partes del mundo y apenas va a entrar en
+891.1|895.3|Latinoamérica o todavía no ha habido launch cuando lo tienen pronosticado.
+895.8|902.2|Sí, hemos hemos empezado y ya llevamos ya desde abril con un una lista de espera
+902.8|906.5|y hemos ido acumulando gente en varios países del mundo y nosotros
+906.5|910.5|desde principio hemos hecho todo nuestro legislación,
+910.8|914.2|todo lo legal en los países donde vamos a estar en principio,
+914.8|920.4|en donde es como como nosotros somos una una empresa de confundadores que llevan
+921.0|925.5|años con con varias empresas, incluso con con empresas que han tenido un mucho
+925.5|930.8|éxito en telecomunicaciones, en la tecnología en en en tech.
+930.8|938.0|Entonces nosotros hemos hecho todo como sobregorde de de de tener legislación
+938.0|942.3|todo legal en todos los países, incluso a nosotros y también nuestros partners,
+942.5|947.5|que son los que quitas ponen algo de tecnología atrás, que usamos su tecnología.
+948.1|948.5|Entonces
+949.4|955.2|llevamos ya como dos semanas entrando poco a poco los que estuvieron ahí
+955.2|960.3|en principio en la lista de espera y estamos en como un un web app ahora
+960.3|968.0|mismo cuando lanzamos el el el aplicación nativa de de iOS y también de Google,
+968.4|974.1|de Google Play, pues ahí de Android, pero ahí vamos a lanzar sobremente en enero.
+974.4|979.0|Estamos mirando ya para lanzar full en enero y sí que vamos a lanzar en todos
+979.0|983.1|los países, no es como si estamos haciendo como un un mini sandbox en un
+983.1|984.5|país y vamos de uno a otro.
+984.6|988.4|Nosotros queremos coger toda la información de cómo se usa el producto,
+988.4|993.0|porque en cada país hay gente con necesidades diferentes.
+993.5|997.9|Por ejemplo, en países africanos se mandan mucho entre familia.
+998.3|1005.0|Pero como hoy te mando a ti, el estado me mandas a mí y le le falta confianza
+1005.0|1007.4|en los pueblos y también en los bancos.
+1007.8|1010.7|En, por ejemplo, Latinoamérica, los países latinos,
+1011.5|1016.4|ahí es como más manda a los hijos o los hijos han ido a trabajar en otro
+1016.4|1018.3|país y quieren mandar dinero a los padres.
+1018.9|1022.9|Y aquí es como una manera que no tienes que esperar hasta que el banco abre
+1022.9|1028.1|el lunes, puedes tener toda la instante e incluso con la producto que tenemos,
+1028.2|1033.8|una tarjeta de visa virtual ahí se puede gastar como al momento.
+1037.2|1041.3|Bien, y mira, la mayoría de las wallets
+1041.3|1046.6|de autocustodia, pues tú sabes perfectamente que se tiene que hacer
+1046.6|1050.8|una frase de 12 semillas para una una frase semilla de 12 palabras
+1051.3|1056.1|donde tienes que apuntarlo las palabras y la otra es pues a veces
+1056.7|1060.2|Phantom ya tiene la opción de hacerlo con correo.
+1060.5|1066.8|En este caso, Defycom va a tener la opción para que sea todo esto abstracto.
+1067.3|1070.0|Primero, la primera capa para
+1070.0|1074.3|nosotros en a nivel de seguridad es que tú puedes crear tu propia pasquita
+1074.3|1079.3|y usas tu biometrica de tu portátil de tu móvil.
+1079.8|1082.8|Entonces, igual que escanear tu cara para desbloquear tu móvil,
+1083.2|1085.6|tú puedes escanear tu cara para desbloquear tu
+1086.7|1088.2|wallet de Defy.com.
+1088.8|1090.9|Entonces ahí es la primera.
+1091.5|1094.9|El segundo es que, claro, tú puedes tener tu frase de semilla,
+1095.3|1097.2|lo guardas igual que cualquiera.
+1097.6|1101.7|Entonces nosotros, por ejemplo, cuando tú haces el KYC, que es el
+1101.7|1106.2|autorización para que tú puedes mandar dinero o sacar dinero de la cuenta,
+1107.1|1110.5|ahí también tenemos acceso a tu email si hay que recuperar.
+1110.8|1111.3|Pero al principio,
+1112.5|1116.5|al final tenemos que decir que cada usuario tiene su responsabilidad de saber
+1116.5|1123.0|que es su pasquita, su clave de acceso y también que no van a perder
+1123.0|1127.2|ni van a poner su dedo delante de otra persona o lo que sea para
+1127.2|1128.6|para abrir su wallet.
+1128.7|1131.6|Igual que no lo van a hacer en su móvil.
+1132.2|1135.4|Entonces, primera capa es con Pasky,
+1135.9|1137.5|con la biometrica de tu propia
+1139.5|1140.7|ordenado o móvil.
+1143.8|1144.8|Buenísima de hecho.
+1145.0|1149.9|Eso es, yo creo que algo buenísimo para todos los normes que tengo en serio
+1149.9|1154.9|que va a ser un un mercado o un objetivo mercado de Defy, no?
+1155.3|1159.0|Quieren abstraer, de hecho, creo que no quieren mencionar mucho cripto
+1159.5|1165.1|o si quieren como que hacer este mix de normis y gente en cripto o está más
+1165.1|1168.0|dirigido a los normis, está más dirigido a gente que ya es cripto native.
+1168.5|1170.5|Cómo tienen definidos ese mercado bien?
+1171.7|1176.9|A ver, hay cada tipo de usuario y nosotros queremos poner una experiencia
+1176.9|1181.7|de producto que la gente no tiene que ni pensar de la tecnología que hay atrás.
+1182.6|1187.6|Hemos hecho con unos personas de nuestro equipo un un
+1188.2|1192.2|como se llama UI en español, User Interface y uno.
+1193.4|1197.3|Cómo parece, cómo funciona la experiencia del usuario.
+1198.1|1199.3|Le hemos hecho genial.
+1199.7|1203.6|Tenemos las versiones, tú puedes tener en oscuro, tú puedes poner en claro.
+1204.9|1206.6|Tú puedes customizarlo como quieras.
+1206.8|1209.1|Entonces, nosotros tenemos todos los
+1209.1|1215.2|herramientas que necesitas debajo de solo un producto y es todo ahí.
+1215.2|1217.5|Entonces, si tú eres una persona que está
+1217.5|1223.4|usando solo para mandar dinero a un amigo o regularmente a tu madre o padre,
+1223.6|1228.2|lo que sea, te puede usar el producto solo para esto y eso puede ser lo que nosotros
+1228.2|1234.2|llamamos normis, igual que tú vas a un Western Union o tú vas a usar RealMoneyTransfer.
+1234.4|1236.3|Aquí tienes la opción para hacer lo mismo.
+1236.6|1241.5|Nosotros manejamos todo el tema de de las monedas diferentes del mundo.
+1242.1|1247.8|Entonces, tú puedes mandar de uno a otro y se guarda en stablecoins, etcétera, etcétera.
+1247.9|1253.4|Luego habrá gente que quizás quieren hacer más como a nivel de inversión para
+1253.8|1257.0|para apostar un poco más que hay unas ideas que se puede
+1257.0|1261.0|se puede hacer, se puede invertir, se puede
+1262.7|1266.6|mirar nuestra página web que se lanzará de aquí en breve con muchos ideas.
+1266.9|1270.8|También en las acciones tú puedes comprar de tokenized stocks.
+1270.8|1275.9|Por ejemplo, de Nvidia, ya sabes cómo es para el mercado esta semana.
+1276.5|1280.8|Pero si llega el momento que quieres comprar más, pues mira, tú puedes hacer esto también.
+1281.0|1285.9|Entonces, hay funcionalidad dentro del producto que ya la gente normi está
+1285.9|1288.2|acostumbrado en varias aplicaciones que tienen.
+1288.4|1293.2|Si tú abres tu cuenta de Revolute, hoy en día tú tienes acceso a una pestaña de
+1293.2|1296.1|crypto, una pestaña de inversiones, una pestaña de cuentas corrientes.
+1296.8|1299.8|Entonces, ya la gente está bastante acostumbrada a esto como
+1299.8|1303.0|crossover, como esto puente entre web 2 y web 3.
+1303.6|1308.0|Pero nosotros hemos puesto una experiencia y una aplicación con una estética
+1308.4|1312.4|que es tan fácil que la gente puede usar sin
+1313.2|1317.5|tener que pensar qué es la tecnología atrás, porque nosotros más o menos
+1318.2|1322.9|escondemos esa tecnología, porque todo va a través del producto, a través
+1322.9|1326.3|de la funcionalidad del producto y hemos hecho con un equipo espectacular.
+1332.2|1337.8|Buenísima y fíjate que eso, eso que dices que voy a poder comprar stocks era
+1337.8|1339.0|va a ser una feature.
+1339.5|1346.5|Además, me imagino, no sé, ya ves que hay ciertos volts donde yo puedo recibir
+1346.5|1348.0|yields sobre mis estables.
+1348.4|1349.0|Exacto.
+1349.1|1351.6|Entonces, no sé si nos puedas platicar.
+1351.6|1355.7|Además, esos ese tipo de features que va a tener la la wallet, porque estamos
+1355.7|1357.2|todos muy ansiosos por conocerla.
+1357.7|1362.3|Es ahorita nomás hay waitlist y de hecho, gente, aquí voy a aprovechar para hacer
+1362.3|1363.6|una pausa, un paréntesis.
+1364.2|1368.4|Sigan a la cuenta de defi.com en español, que es la que está como
+1368.4|1374.4|confitriona y sigan también a ven, porque vamos a a ver, a ver por ahí.
+1374.7|1375.6|Van a estar posteando
+1376.2|1381.4|todas las actualizaciones que va a ver de defi.com, todos sobre launch y
+1381.4|1384.0|muy importante, registrense también a la waitlist.
+1384.2|1386.5|La vamos a poner aquí cuando acabamos el espacio
+1386.5|1388.2|y la vamos a estar compartiendo.
+1388.3|1392.0|Igual está pineada en el perfil del holder para que se metan ahí a
+1392.8|1394.4|registrarse en cuanto puedan.
+1394.7|1400.1|Y pues nada, ven, no os gustaría saber es específicamente si se puede saber.
+1400.4|1404.7|No sé las features, las features que va a tener la wallet, las que nos puedas
+1404.7|1406.8|compartir, eso que dijiste los token stocks.
+1407.1|1412.9|Me encanta hacerlo tan sencillo como en la wallet, pero no sé si nos puedas
+1412.9|1415.2|comentar más sobre launch.
+1415.7|1416.4|Tal vez, sí, claro.
+1416.8|1418.4|Bueno, primero, seguimos un poco como
+1418.4|1422.1|el ido de stocks, que
+1423.0|1427.3|nosotros no solo ponemos como igual que otras páginas de inversiones,
+1428.7|1432.1|que son los precios y está la vez en una tabla y nada.
+1432.3|1433.5|Nosotros estamos poniendo como
+1434.4|1438.5|junto con noticias, por ejemplo, vamos a tener un fuente de noticias brutal,
+1439.0|1442.4|como cada día o casi cada hora tú puedes entrar y hablar noticias de
+1442.4|1443.9|todo lo que está pasando en mercado.
+1444.4|1447.3|Y nosotros, pasado en estas noticias, creamos como
+1448.2|1450.6|lo que llamamos como ideas, no?
+1450.9|1453.1|Entonces hay como trading ideas entre
+1454.4|1458.0|esto está pasando, puede recuperar, etcétera.
+1458.1|1460.4|Y luego pone como sentimiento también de la gente.
+1460.6|1463.1|Entonces tú ves esto ya en unas plataformas de inversión,
+1463.6|1467.5|pero nosotros siempre estamos al corriente de lo que está pasando en el mercado
+1467.5|1470.2|y el por qué. Y tenemos también un
+1470.2|1475.1|un sistema, un un un feature que es también con la idea
+1475.5|1481.8|que va como analizando todo el mercado pasado en en en chat, en noticias, etcétera, etcétera.
+1481.9|1485.0|Entonces es el primero en en las ideas.
+1485.2|1488.7|Entonces también tú puedes ver todos los mercados, los mercados de de varios
+1489.4|1492.7|protocolos también, que sea Bitcoin, que sea Ethereum, que sea Teda,
+1494.6|1496.4|USDC, XRP, Solana, lo que sea.
+1496.6|1498.7|Tú puedes también hacer trading en esto.
+1499.7|1503.6|Entonces la gente que ya están acostumbrados a hacer este trading quizás
+1503.6|1506.1|es la página donde llegan y te vas a usar lo más.
+1506.6|1508.7|Una persona que no está acostumbrado, quizás están
+1508.7|1513.9|comprando unos unos stablecoins o moviendo stablecoins entre familia y ya.
+1514.0|1519.1|Entonces ya tenemos como varios features a nivel inversión y a nivel a nivel de
+1519.6|1521.6|de de enviar y recibir.
+1521.6|1527.3|Entonces otro que tenemos es la tarjeta visa virtual que tú puedes igual que
+1527.3|1531.9|tienes otros tarjetas en tu Apple Pay, en tu Google Pay, lo que sea.
+1532.8|1536.8|Crees la tarjeta dentro de la aplicación y ya lo tienes al instante en tú.
+1537.6|1539.9|Tu Apple Pay, por ejemplo, y tú puedes ir pagando.
+1540.3|1541.7|Tú pagas en uno de los modelos local.
+1541.9|1546.0|Nosotros encargamos del del cambio y verás como con
+1546.0|1548.2|tanta claridad lo que lo que te sale
+1549.4|1555.2|el el el el intercambio, el la tarifa del intercambio, etcétera.
+1555.2|1557.7|Y luego, cuando estás moviendo el dinero,
+1557.9|1560.8|también puedes ser moviendo entre una moda a otra.
+1561.0|1563.6|Tú puedes mover entre USDC y Ethereum.
+1563.8|1566.4|Entonces haciendo lo que en este mundo llaman swaps, no?
+1566.9|1571.1|Pero nosotros estamos con la opción de convertir y luego ya tú puedes hacer
+1571.1|1574.7|onboarding o sea un ramping de tu dinero
+1574.7|1580.1|a través de varias maneras y y saca también que es otro otro otro
+1580.1|1581.5|otro alimente que tienes.
+1581.9|1583.0|Luego hay noticias
+1583.9|1586.1|que ya va a linkado con
+1587.5|1590.6|con con lo que puedes hacer en en trading.
+1591.4|1596.1|Luego hay una opción de yield que tú puedes tener en estos votes.
+1596.3|1603.0|Como tú dices los yields en otras posiciones con varias API que que tú puedes
+1603.0|1607.2|ver lo que te da, etcétera, etcétera, antes que lo pones.
+1607.7|1611.8|Y eso es una cosa que vamos a ver como la gente la usa, pero creo que va a ser muy
+1612.3|1616.2|popular. Y luego tenemos un un un espacio de aprender.
+1617.5|1621.7|Porque porque queremos que la gente entiende muy bien lo que están haciendo.
+1622.0|1626.7|Creemos que la gente se acostumbra a las las palabras claves
+1627.5|1630.6|que saben lo que es un stablecoin, que saben lo que es un yield,
+1630.6|1635.8|que entienden los los riesgos si es una inversión y tenemos una plataforma
+1635.8|1639.8|casi completamente para que la gente aprende.
+1639.9|1643.6|Tenemos una cosa que vamos a lanzar que se llama Define Masters Maestros,
+1643.9|1649.1|que será como tú puedes sentar ahí en lugar de mirar a Netflix esta noche.
+1649.4|1653.7|Pues te pones dos horas y ya tienes como más conocimiento de lo que es
+1653.7|1655.8|y lo que puedes hacer en Define.com.
+1655.8|1659.0|Y eso es una cosa que vamos a a poner como
+1659.8|1662.2|ya como en principio del año que viene.
+1662.5|1666.6|Entonces tú tienes sus cuentas, tienes todas las opciones de mover y también tienes
+1666.6|1672.2|tu ID, la identificación de Define, que es tu nombre punto Define.com.
+1672.6|1675.4|Y eso es una cosa que es muy interesante.
+1675.4|1680.9|Porque claro, como cada plataforma nueva hay como un una carrera para llegar
+1681.3|1683.1|a registrar tu tu nombre.
+1683.1|1686.9|Y eso es lo que estamos viendo, que la gente tiene tantas ganas de registrar su nombre
+1687.6|1693.8|y estamos ya como dando acceso a esto y monetizando como crean su nombre si es
+1693.8|1699.3|el mismo nombre que usan en la cuenta de ex, por ejemplo, o es un nombre que ponen
+1699.3|1704.2|lo más corto que pueden y estamos viendo como la gente la usa y van como
+1704.2|1707.8|enviando dinero entre amigos, porque también tenemos el sistema de referrals
+1708.4|1712.9|que tú puedes traer un amigo también en la plataforma y así ya sabes
+1713.1|1716.7|que sois dos y podéis mandar en el entre uno y entre otro.
+1719.7|1722.2|No, pues está bastante completa esta
+1722.2|1726.2|esta Wallet Ben, de hecho me llama mucho la atención lo que comentas, porque era
+1726.2|1729.9|una pregunta que tenía y es una es una pregunta muy común.
+1730.0|1733.8|Ahí me la hacen demasiado sobre todo los normis cuando les habla sobre alguna
+1733.8|1737.8|Wallet ya saben normalmente para un normi una Wallet lo nuevo que le
+1737.8|1741.6|presentas es que su dinero no está en un banco, está bajo su bajo su control.
+1741.6|1747.6|Pero la primer duda que surge siempre es OK, pero cómo convierto o sea,
+1747.6|1750.5|cómo compró en el en el super, no?
+1750.7|1755.7|La mayoría de la gente lo que se refiere es oye, pues ok, ya tengo mis stablecoins,
+1755.8|1758.2|pero cómo los convierto a mi banco?
+1758.3|1761.9|Y ahorita tú hablas de un on-rump y un on-rump para hacerlo ahí directamente.
+1762.2|1768.0|O sea, desde el e-fi tú puedes enviarlo directo a a tu cuenta bancaria en
+1768.4|1772.1|pesos, porque esto es algo que no muchas Wallets tienen.
+1772.5|1776.0|Y digo yo, yo por los comentarios que recibo en mis vídeos veo que este es
+1776.0|1779.5|uno de los problemas y de las dudas más grandes que tiene la gente.
+1779.6|1783.0|Como que se se imaginan, OK, pues si tengo un dinero fuera del sistema,
+1783.1|1787.3|pero cómo le voy a hacer a la hora de pagar renta o a la hora de ir al restaurante?
+1787.7|1788.5|Sí, exacto.
+1788.7|1793.1|Una cosa es con la con la tarjeta que tú puedes ver a como creo que estáis
+1793.1|1797.0|en México, que tú puedes ir a tu oxo o lo que lo que es el
+1797.5|1801.3|creo que es oxo, que tenéis, tú puedes ir a gastar ahí.
+1801.8|1804.9|Entonces ahí nosotros se encargamos de la conversión.
+1805.4|1809.6|Vale, segundo, si tú quieres hacer off-ramping para para mandar tu cuenta bancaria,
+1810.1|1814.3|tú puedes, tienes los datos y puedes también hacer lo que es cash out,
+1814.3|1816.8|por ejemplo, de esto.
+1817.5|1821.9|Entonces para los normies, por ejemplo, al final es igual.
+1821.9|1824.6|No queremos que la gente piensa demasiado en la tecnología.
+1825.0|1829.3|Queremos que la gente disfrute del diseño de la experiencia de l'aplicació.
+1829.4|1836.8|Queremos invertir mucho en esto y verás unos como pistas de lo que va a
+1836.8|1845.6|parecer la aplicación, por ejemplo, tenemos unos unas imágenes de lo que parece el diseño
+1845.6|1851.0|y tendremos un vídeo en breve, creo que saldrá el lunes en nuestro
+1851.0|1855.0|página web que es como la gente usa la aplicación con bares,
+1855.1|1862.5|pantallas y las animaciones de cómo se se cumple un un un transacción, etcétera.
+1862.5|1863.6|Entonces es más como
+1864.5|1868.0|no queremos queremos que funciona como sin pensar.
+1868.5|1871.7|Entonces ahí la gente no hace pero como es, como es, como es,
+1871.7|1873.1|la gente hace está hecho.
+1873.2|1877.8|Queremos llegar a la solución en lugar de que la gente dentro de nuestro producto
+1877.8|1878.9|está pensando en el problema.
+1878.9|1882.8|Entonces la solución viene primero y nosotros siempre estamos pensando en esa
+1882.8|1887.3|solución y como digo, cuando nosotros estamos en cualquier país, que sea México,
+1887.6|1894.3|que sea que sea Argentina, que sea Brasil, lo que sea, vamos a tener todo lo legal
+1894.8|1900.1|ahí, como acorde con la ley, para que podamos dar acceso a todas las
+1900.1|1901.5|herramientas que tiene nuestro producto.
+1902.0|1906.6|Entonces con esto ya la gente no tiene que pensar, solo tienen que pensar
+1906.6|1908.0|a lo que quien hace con su dinero.
+1908.3|1911.8|Si quieren ahorrar, si quieren guardar, si quieren gastar, si quieren mandar.
+1912.5|1915.6|Nosotros damos toda la plataforma para hacer esas opciones.
+1919.4|1921.3|Adelante, Moni, creo que tienes una pregunta.
+1922.3|1923.8|Bueno, quería decir algo.
+1924.1|1929.3|Verdad, ven que si me invita a cenar este Adrián, pero queremos dividir la cuenta
+1929.3|1931.5|lo podemos hacer a través de tifai.com.
+1932.2|1933.8|Claro, sí, exacto.
+1934.1|1937.4|Entonces imagina, esto pasa mucho en
+1937.4|1939.8|Estados Unidos, por ejemplo, que tienen una cosa que se llama Venmo,
+1940.3|1945.2|que alguien paga la cuenta, pon, la cuenta estaría 100 dólares y sois 5,
+1945.4|1950.3|20 cada uno y alguien paga la cuenta y los otros mandan a su Venmo.
+1950.5|1954.4|Oye, Benz Room me mandas el Venmo, vale, y recibo 80 más de vuelta.
+1954.9|1956.7|Y aquí ahora podemos hacer lo mismo.
+1957.3|1961.2|Si tú vas a cenar en cualquier lugar, yo puedo mandar, oye,
+1962.2|1966.5|yo no te han apagado la cuenta, pues puede mandar mi parte de la cuenta a
+1966.5|1970.3|jonathan.tifai.com y él lo suire y ya.
+1970.4|1973.1|Gracias, chicos. Nos vemos el otro día y ya.
+1975.7|1977.6|Uy, eso es buenísima para para vivir.
+1977.9|1982.8|Cuéntase, Moni lo decía de broma, pero qué buena función, me gustan.
+1983.2|1985.9|Me gusta bastante porque aquí en México, de hecho,
+1986.0|1988.9|hay hasta memes del típico amigo que te dice,
+1988.9|1993.8|yo te transfiero después y nunca te transfieras o le tienes que estar preguntando
+1993.8|1998.3|de que oye, este, cuando me, cuando me transfieres, es todo un meme aquí en México.
+1998.7|2001.3|Y bueno, creo que eso va a, va a ayudar muchísimo.
+2002.8|2004.7|Ben, imagina, imaginemos algo.
+2005.5|2008.0|Imaginemos que yo soy un bici, va.
+2008.7|2009.7|Ojo, qué broma, un.
+2010.4|2013.6|Yo soy un bici, un venture capitalista, fondo de inversión, sí.
+2014.2|2018.0|Ok. Y hay muchas wallets que vinieron
+2018.0|2021.2|conmigo y me acaban de pichear sus funciones.
+2021.7|2025.3|Te pregunto a Tiven cuál es la diferencia principal.
+2025.9|2029.2|Yo ahorita me dijiste varias, no dijiste muchísimas que me gustaron.
+2030.1|2034.1|Pero si tú si dijéramos una principal que
+2034.1|2038.6|diferencía a DeFi.com de todas las demás wallets que hay en el mercado, cuál es?
+2041.2|2045.8|Nosotros es más como la facilidad de todo.
+2047.7|2050.5|Yo diría que damos más control.
+2053.1|2055.7|A todo tu dinero tienes mucho más.
+2055.9|2058.1|Porque hay muchas plataformas, muchas
+2058.1|2061.7|productos que tienen una cosa, no tienen otra, tienen otra cosa, no tienen uno.
+2062.1|2068.7|Y nosotros ponemos todo debajo de un producto y te damos tu control de tu dinero.
+2069.1|2070.8|No tienes que tener un
+2071.9|2077.3|conocimiento de lo que es cripto, de lo que es Web3 y tienes todo debajo de un saldo.
+2077.3|2079.2|Entonces, cuando tú entras y tienes tu
+2079.6|2083.5|página home, página principal, el home page, pues tú puedes ver
+2084.1|2085.1|dónde tienes el dinero.
+2085.2|2090.0|De verido, no puedes tener uno en Stablecore, en USDC, puedes tener uno en
+2090.5|2094.7|saldo de la cuenta que no has puesto en USDC, como acabas de hacer un ramping,
+2094.8|2097.2|puedes tener algo en un yield, etcétera.
+2097.3|2099.4|Entonces, tú ves todo debajo de uno.
+2099.6|2104.8|Entonces, no tienes que tener ningún expertise, no tienes que que sabe
+2105.5|2110.3|nada. Es como una aplicación que ya tienes en la mano,
+2110.4|2115.1|que sea tu banco Santander de México, que sea un Revolute, que sea un Wise.
+2115.9|2116.9|Y nosotros ponemos esto.
+2117.1|2120.8|Y la segunda cosa que si estamos hablando con un venture capitalist,
+2121.4|2122.8|por ejemplo, es el equipo.
+2123.5|2126.1|Hemos juntado un equipo que,
+2126.9|2132.3|primero, tiene mucha historia atrás de a nivel negocio como empresarios que
+2132.3|2135.2|ya han tenido mucho éxito, salidas de empresas.
+2135.6|2140.8|Segundo, un vicepresidente de marketing que viene de muchos años del mundo
+2140.8|2147.2|de Web 3 Crypto, que también el chief product officer, Sam Newman, que es una persona
+2147.2|2151.0|que ha estado en crypto mucho, piensa mucho en la experiencia de usuario.
+2151.5|2158.0|Otro, nuestro diseñador del producto, de lo que parece, como todas visuales.
+2158.6|2161.4|Entonces, al final, los venture capitales invierten la gente.
+2161.4|2166.8|Y nosotros tenemos un grupo y un equipo de gente tan capaz que estamos super
+2166.8|2170.1|contentos de lo que hemos creado hasta ahora y tenemos tantas ganas de ponerlo
+2170.1|2175.0|en las manos de la gente cuando lanzamos como en en en en en enero.
+2175.6|2178.0|Es un equipo crack, como diríamos.
+2179.4|2180.3|Eso, eso.
+2180.6|2183.3|Se nota, no es de se echaron toda la carne al asador.
+2183.4|2188.0|De hecho, me cuesta todavía un poco imaginarlo y eso es algo que me gusta bastante,
+2188.0|2194.6|porque siento que no no hay producto ahorita que que estés en defi o en
+2194.6|2197.8|cripto y se sienta como estar en tu cuenta bancaria.
+2197.9|2198.7|Creo que no la hay.
+2198.9|2201.8|Hay algunos que lo he intentado, pero a fin de cuentas, pues se siente.
+2202.3|2203.6|Se siente muy cripto.
+2203.6|2207.1|Entonces, eso creo que es el es el sueño de todo criptogrón.
+2207.3|2211.2|Y ahorita, por ejemplo, se viene el Genius Act en Estados Unidos en tokenización.
+2211.4|2212.8|Entonces, creo que realmente
+2213.6|2218.3|digo, estoy creciendo, están entrando en un en un gran momento y también, por ejemplo,
+2218.5|2219.9|hablando un poco de los normes también.
+2220.7|2223.0|El tipo es esto de los de yield y de los volts.
+2223.1|2227.5|No ser Estados Unidos, pero aquí en México una cuenta bancaria tradicional no te da
+2227.5|2232.2|la opción a invertir en el DIY.
+2232.6|2234.3|Tienes que mandarlo a certes, por ejemplo.
+2234.6|2237.4|Y todo se hace dentro de su cruzal, tu banco.
+2237.7|2240.0|Yo tuve una cuenta bancaria en Santander, México.
+2240.3|2242.6|Yo vivo en México un año como saliendo de covid.
+2243.6|2246.8|Y cada cosa que quería hacer, bueno, primero la tenía en WhatsApp,
+2247.1|2250.0|que se pasa mucho el WhatsApp, pero el segundo tenía que pasar por el banco,
+2250.0|2251.2|pasar por el banco todo el rato.
+2251.7|2252.7|Y nosotros no queremos eso.
+2252.8|2254.8|¿Para qué tienes que hacer una cola en un banco?
+2255.1|2258.2|Incluso tienes que estar conforme con los horarios del banco.
+2258.3|2261.6|No puedes hacer un domingo, no puedes hacer un lunes a las cinco de la mañana
+2261.6|2265.7|antes que vas a trabajar, tienes que sacar una hora de tu día para hacer
+2265.7|2268.8|una cola en el banco para que todo el mundo hace cosas repetitivas.
+2268.8|2270.3|Entonces nosotros estamos haciendo
+2271.2|2275.9|una aplicación que es conforme con la gente necesita día al día en sus vidas.
+2278.5|2280.0|Buenísimo, eso me gusta también.
+2280.2|2282.8|Creo que van a creo que se puede como
+2284.3|2287.4|incentivar mucho la inversión aquí en México, sobre todo.
+2287.8|2292.2|A mí me sorprende muchísimo que la gran mayoría de mínimo aquí en México,
+2292.4|2295.6|pero te estoy hablando de una mayoría muy, muy grande y los datos no mienten.
+2296.0|2300.4|La gente ni siquiera invierte en setes, que son como los bonos de Estados Unidos.
+2300.4|2303.8|Es algo que a mí siempre me ha preocupado como educador en inversiones.
+2304.2|2307.2|El hecho de que como es que la gente y la gran mayoría de gente sigue,
+2308.3|2312.9|sigue dejando que su dinero pierda valor y muchas por esto los bancos aquí no te
+2312.9|2315.0|la ponen, no te la ponen fácil.
+2315.2|2318.7|Entonces el hecho de y uno como una persona dice no, pues a ver,
+2319.1|2323.5|para invertir en setes tengo que mandar mi dinero a otra cuenta bancaria de
+2324.1|2328.5|entonces ya te pierdes de que no es más rollo, es más fricción.
+2328.5|2333.0|Entonces el hecho de que hay me aparezco un botón pica aquí y te genera un rendimiento
+2333.0|2337.4|X con liquidez instantánea, creo que eso es un
+2338.3|2340.4|si claro, eso es un.
+2352.5|2355.1|Porque incluso en si tú comparas por
+2355.1|2357.0|por ejemplo, Reino Unido, de donde soy yo,
+2357.4|2359.1|a la gente de Estados Unidos.
+2359.6|2361.1|La gente de Estados Unidos, día al día,
+2361.3|2364.1|saben más o menos lo que está en su 401K,
+2364.3|2367.3|que es su plan de jubilación, sus inversiones.
+2367.5|2368.5|Saben qué acciones hay.
+2368.9|2371.6|Tienen un conocimiento brutal de los mercados.
+2371.7|2373.9|Oye, en Viria voy a comprar más acciones hoy.
+2374.3|2376.9|Y tú tienes conversatis normales en una cena
+2376.9|2379.5|sobre inversiones y finanzas.
+2379.9|2382.2|Y en Reino Unido no es tanto.
+2382.4|2383.4|Y en España menos.
+2383.4|2385.4|Y seguramente en Latinoamérica menos.
+2386.2|2388.8|Entonces, nosotros estamos aquí también para guiar,
+2389.5|2393.6|para dar consejos, para mostrar lo que se puede hacer,
+2393.7|2396.1|lo que no, con nuestros plataformas de educación
+2396.1|2397.9|entre Learn y Define Masters,
+2398.1|2403.4|que será para aprender todo que es alrededor de cripto.
+2404.1|2407.6|Y luego, con todo esto que tienes a tu arma,
+2408.4|2411.1|todas las balas de información, de educación que tú tienes,
+2411.1|2413.1|cuando tú entras en nuestra aplicación,
+2413.5|2416.6|tú vas a tener todo como en inglés, digamos, seamless.
+2417.0|2419.7|Como si no hay ninguna tecnología,
+2419.8|2423.1|atrás ni ninguna cosa calculando cualquier cosa.
+2424.4|2428.7|Haces un movimiento de esto, esto, como dices tú, instantánea.
+2429.4|2432.5|Y sin que tú sabes que la tecnología,
+2432.7|2435.0|lo que estamos atiendo, pero nosotros estamos como,
+2435.5|2436.9|claro, todos están en el blockchain,
+2437.2|2440.4|y usamos unos partners para hacer cosas distintas.
+2440.4|2443.8|Pero en la aplicación, el usuario tiene que sentir
+2444.5|2446.8|que es todo muy fácil, que es muy fácil,
+2446.9|2448.9|es al momento, no hay confusión.
+2449.3|2451.3|Y si hay cualquier cosa, una pregunta,
+2451.5|2453.9|nosotros tenemos un customer service,
+2454.0|2457.6|como atención al cliente, como directo, live,
+2457.8|2460.6|tenemos personas, incluso en los primeros meses,
+2460.8|2463.0|vamos a tener acceso a personas de nuestro equipo
+2463.0|2464.4|a través de un WhatsApp también,
+2464.7|2466.0|que nos pueden dar feedback.
+2466.5|2469.1|Estamos aquí con mucha claridad
+2469.1|2472.4|y tienes mucho acceso a nuestro equipo
+2472.4|2474.2|y también con customer service.
+2476.8|2478.1|Totalmente acuerdo con eso.
+2479.0|2482.0|Se nota el compromiso, justamente, como fue me iba a decir Irma.
+2482.8|2487.4|Y fíjate que ahorita que va a hacer lunch,
+2488.3|2491.1|ustedes van a hacer lunch mundialmente,
+2491.2|2493.8|o también van a penetrar Latinoamérica
+2493.8|2496.5|como poco a poco, a lo mejor empezando por México.
+2497.4|2499.6|¿Qué han visto del mercado latino?
+2499.6|2501.0|Me da mucha curiosidad saber eso.
+2501.2|2503.0|Sí, a ver, de mercado al mercado,
+2503.7|2505.2|si pensamos en Latinoamérica,
+2505.4|2507.7|primero hay varias preocupaciones
+2507.7|2509.7|que tiene la gente de país a país.
+2509.9|2512.2|Sabemos que históricamente un país, por ejemplo,
+2512.4|2515.7|como Argentina, que sufre de hipoinflación,
+2516.4|2518.5|que su módula se desvalúa,
+2519.5|2521.5|bueno, semana tras semana,
+2521.6|2524.5|si tú tienes tu dinero en peso argentino,
+2524.7|2526.2|por ejemplo, el año que viene,
+2526.2|2529.5|va a tener un valor de, ahora que está bajando,
+2529.7|2532.0|pero de 20% menos de lo que sea.
+2532.5|2536.3|Y nosotros tenemos que mostrar a los argentinos,
+2536.4|2538.1|por ejemplo, lo que es un stablecoin,
+2538.5|2540.5|lo que es poner algo en USDC.
+2541.1|2543.5|Y entonces, ahí tienes más estabilidad.
+2543.7|2545.2|Sí que hay inflación,
+2545.3|2547.9|sí que hay desvaluación del dólar,
+2548.1|2552.7|y el stablecoin USDC está como anclado al dólar,
+2553.0|2554.0|pero mucho menos.
+2554.0|2556.8|Y tenemos unos países que tienen este problema de hipoinflación.
+2557.1|2558.2|Sabemos lo de Venezuela.
+2558.7|2560.7|Bueno, Venezuela no es un país que entramos en principio,
+2560.9|2562.6|por, ya sabemos las fracciones que hay,
+2563.2|2565.4|pero México, por ejemplo, que tiene su peso,
+2566.5|2568.4|ahora hay mucha inversión en México.
+2569.0|2571.5|Yo, por ejemplo, he visto mucha gente que se ha mudado de Nuevo York
+2571.5|2573.3|a Ciudad de México,
+2573.7|2576.2|porque lo están disfrutando tanto,
+2576.4|2577.6|y esta ciudad está creciendo
+2577.6|2579.0|y también la inversión en el país.
+2579.6|2584.5|Pero, aun así, hay desvaluación de la moneda.
+2584.9|2587.2|Pero también en México puede ser que una persona
+2587.2|2589.9|que está trabajando de Ciudad de México
+2589.9|2592.9|quiere mandar dinero a su madre en Nuevo York
+2592.9|2595.5|o a su padre en Los Ángeles.
+2596.1|2597.9|Entonces, nosotros vamos de país a país,
+2598.1|2600.9|y sí, vamos a estar en bastantes países en principio,
+2601.3|2603.6|pero vamos a ver cómo la gente usa la aplicación,
+2604.1|2605.2|qué herramientas usan más,
+2605.2|2609.2|qué herramientas buscan, qué feedback tenemos.
+2609.8|2612.7|Por eso estamos soltando poco por poco para escuchar
+2612.7|2616.6|a nuestra comunidad para ver lo que quieren más
+2616.6|2619.1|y lo que quieren más y lo que usen más y lo que usan menos
+2619.1|2622.3|para que nosotros podamos seguir con nuestro plan,
+2622.6|2623.8|el roadmap del producto,
+2624.6|2627.8|y lanzamos los features, los herramientas, poco a poco
+2627.8|2630.0|para que la gente disfruta al máximo.
+2634.1|2634.8|Buenísimo, Ben.
+2635.3|2637.7|Y hoy, para ir más o menos cerrando un poco,
+2637.7|2640.7|y para la audiencia, que ya es criptobro,
+2640.9|2643.4|que tenemos bastante aquí, que ya se las saben todas,
+2644.7|2647.2|ya han hecho periodo de dinero en DeFi,
+2647.5|2650.1|han cometido todo tipo de errores para ellos,
+2650.4|2654.7|qué ventajas trae DeFi y DeFiCon.
+2654.8|2656.6|Por ejemplo, una es lo de las direcciones,
+2656.8|2659.9|a mí me gusta bastante, porque eso no comete errores,
+2660.0|2662.2|pero hace raro también hablabas sobre un tipo,
+2662.5|2665.5|no sé si lo entendí bien, pero entiendo yo qué me meto
+2665.5|2667.5|y que, por ejemplo, ahí puedo ver noticias financieras
+2667.5|2669.4|y ahí me parece envidium, me parece Bitcoin,
+2669.7|2672.6|y al parecer le clico y ya puedo trader Bitcoin, ¿no?
+2672.7|2673.9|Algo así, ¿entendí?
+2674.4|2678.0|Sí. Siempre habrá criptobroos, como dices tú,
+2678.2|2682.9|que son gente que son súper mega-eficionados
+2682.9|2685.8|a todos los criptos hasta que juegan
+2685.8|2687.7|entre dos exchanges, el average,
+2687.9|2691.7|diferencia entre tarifas, etcétera, etcétera.
+2692.1|2694.7|Nosotros sí que estamos para los criptobroos,
+2694.7|2697.9|porque ponemos un producto superior a los productos
+2697.9|2700.2|que quizás ya tienen la mano, o ya tienen su ordenador.
+2700.5|2704.4|Hay unos personas que tienen que poner un plugin a Google Chrome,
+2704.5|2707.1|como un MetaMask o lo que sea, por ejemplo,
+2707.4|2710.8|para hacer su wallet, pero nosotros lo ponemos
+2710.8|2714.9|en la mano de toda la gente y, como digo, es autocostodial.
+2715.5|2717.7|Y esto es una cosa que les interesaría mucho,
+2717.9|2720.8|porque hay muchos exchanges centralizados,
+2721.3|2724.6|que es sex, ¿no?
+2725.0|2730.2|Entonces, nosotros somos DeFi, somos autocostodial,
+2730.6|2733.2|y ahí yo creo que la gente va a ver la ventaja.
+2733.4|2737.8|Y sí que los criptobroos van a tener su nombre en principio
+2737.8|2740.2|y van a estar como early adopters en nuestra plataforma
+2740.2|2744.7|y, como digo, el producto, yo digo con tiempo de cien confianza
+2744.7|2748.8|que es superior a nivel de usabilidad,
+2748.8|2752.3|a nivel de estética, a nivel de velocidad,
+2753.2|2756.6|a nivel de comprendimiento, nosotros vamos a estar superiores.
+2759.0|2760.5|Ah, buenísima, buenísima.
+2760.6|2762.9|De hecho, ya queramos usar la ventaja,
+2763.9|2767.9|ahí acabábamos de peñar el post del holder
+2767.9|2769.5|donde van a poder registrarse al waitlist
+2769.5|2772.9|y justamente tocando ese tema de ventaja del waitlist,
+2773.2|2774.6|¿qué podemos esperar del waitlist?
+2774.9|2776.7|¿Por qué registrarnos en estos momentos?
+2777.2|2779.5|Sí, bueno, estamos incrementando la velocidad
+2779.5|2785.1|en que entramos la gente del waitlist.
+2785.2|2787.1|Sí que estás subiendo bastante el waitlist,
+2787.2|2789.6|pero nosotros daremos también la oportunidad
+2789.6|2791.6|que cuando tú entras,
+2791.8|2794.3|tú también puedes mandar unos referrals contigo
+2794.3|2796.1|y ellos entran contigo.
+2796.6|2799.1|Entonces, yo siempre digo apuntate en el waitlist,
+2799.3|2802.1|coge tu enlace de referral, comparte ese enlace
+2802.1|2804.3|porque también es de salta el waitlist.
+2804.4|2806.9|Nosotros tenemos internamente un leaderboard
+2806.9|2809.9|de la gente que ha compartido su código de referral
+2809.9|2811.4|y esta gente va subiendo.
+2811.7|2815.2|Entonces, el próximo bloque de equistozonas que vamos a meter,
+2815.8|2817.1|pues ellos entrarán.
+2817.5|2820.4|Entonces, yo te digo muy importante que si estás,
+2820.7|2824.2|que mandas tu enlace a tus sigadores de equis
+2824.2|2826.9|o donde tienes el más como audiencia
+2827.3|2829.1|para que tú subes el leaderboard.
+2830.7|2833.6|Nosotros, estamos ahora a finales de noviembre,
+2834.3|2836.8|como otra vez de diciembre llegando a Nero,
+2837.0|2839.7|donde vamos a abrir a todo el mundo,
+2840.8|2843.5|habrá como bloques de personas que van a entrar a la recación
+2843.5|2845.1|y pueden empezar a usarlo.
+2847.9|2848.9|Pues ya escucharon, Banda,
+2849.4|2852.2|ahí el hecho de registrarse ahorita la waitlist
+2852.2|2852.9|es estar early.
+2853.5|2857.2|No dudo que también vaya a haber algunos beneficios
+2857.2|2859.2|ahí por pasar tu código.
+2859.6|2862.2|Entonces, ahorita es cuando, o sea,
+2862.8|2865.5|estamos antes, estamos en un momento prelaunch
+2865.5|2868.3|de DefiCom, ya escucharon todo lo que viene
+2868.3|2870.6|y el compromiso que hay detrás del equipo,
+2871.0|2872.1|el equipo está cracked.
+2872.5|2875.1|Entonces, creo que es una buena oportunidad.
+2875.4|2878.0|Ahorita que vamos a empezar a un nuevo año, un nuevo ciclo,
+2878.6|2880.3|viene el Genius Act, como mencionó Irre.
+2880.4|2885.8|Entonces, ahí está lo que es el link
+2885.8|2887.3|para que se puedan registrar.
+2887.9|2891.9|Y pues nada, Ben, ahorita ya casi la hora de este space,
+2892.4|2894.6|te agradecemos muchísimo por tu tiempo
+2894.6|2897.8|y te deseamos el mejor de los éxitos en el launch.
+2898.6|2898.9|Gracias.
+2899.9|2902.0|Y pues nada, también darlas gracias a Moni.
+2903.8|2907.4|Como no sé si alguien aquí en la audiencia
+2907.4|2909.8|tenga alguna duda, la puede poner aquí en los comentarios.
+2910.6|2912.9|Y bien, después responderla o si no ahorita,
+2913.8|2916.1|Ben, no sé si tengas algún mensaje
+2916.1|2919.4|que darnos aquí a los latinos que te estamos escuchando.
+2920.2|2924.4|Sí, a ver, como yo he vivido en todos los mundos,
+2924.4|2927.4|yo he vivido en Costa Rica, yo he vivido en México,
+2928.0|2929.7|yo he vivido en España, yo he vivido en Estados Unidos,
+2929.8|2931.3|yo he vivido en Reino Unido.
+2931.8|2935.3|Y cuando yo viajo, siempre busco una solución local
+2936.7|2940.1|para organizar mi dinero, para gastar, para traer,
+2940.3|2941.9|para ver a TV, para facturar, lo que sea.
+2942.6|2945.6|Y esta es una aplicación que yo lo usaría.
+2945.8|2947.3|Yo lo usaría si estoy viajando,
+2947.5|2949.8|yo lo usaría si estoy día al día en Reino Unido
+2949.8|2950.7|o Estados Unidos.
+2951.1|2953.8|Entonces, yo creo que sí que es la aplicación para todos,
+2954.2|2959.6|y yo creo que encontrarás tu herramienta del producto
+2959.6|2963.3|que es perfecto para ti, que sea compartir cuentas,
+2963.5|2967.1|que sea invertir, que sea mandar dinero a la familia,
+2967.4|2971.2|recibir dinero desde tu familia, si eres un estudiante.
+2971.8|2972.7|Entonces, ¿cómo?
+2973.6|2976.3|Eso pasa todo como al instante.
+2976.9|2981.3|Entonces, yo digo, prueba, lo bajas,
+2981.3|2984.3|empiezas poco a poco, vas usando, vas aprendiendo,
+2984.9|2989.3|y vas como desultando de nuestro producto de DeFi.com.
+2991.1|2993.8|Y olvidaste uno de los mejores,
+2994.1|2996.1|que es poder dividir la cuenta instantáneamente
+2996.1|2999.6|y que tus amigos, ahí para que el Israel no me pague rápido
+2999.6|3001.2|porque luego se hace, wey.
+3001.3|3003.6|Exacto, que no se escapen al baño.
+3004.6|3006.3|Sí, que no se nos escape.
+3006.8|3008.3|Bueno, ven. Muchísimas gracias.
+3008.3|3011.9|Gracias, eh. Te deseamos los mejores éxitos
+3012.4|3013.6|y un abrazo. Muchas gracias.
+3014.6|3015.9|Vale, muchas gracias, chicos.
+3017.1|3020.6|Vaya a todos, gracias por estar por acá y gracias, Moni, también.
+3021.2|3022.7|Y vayan a apartar su nombre también.
+3023.5|3025.7|Para que se registren para que aparten el nombre.
+3027.0|3029.6|Sí, pónganse las pilas antes de que se los gane.
+3031.7|3033.8|Gracias a todos por estar escuchando también.
+3035.1|3036.1|Adiós, chicos. Gracias.
+3036.1|3037.4|Muchas gracias.
