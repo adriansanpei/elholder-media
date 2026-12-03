@@ -19,3 +19,4 @@ post_7a6bc8c9-b648-431b-a757-b40e65f5cfac  2026-11-03  Barrida Demócrata / 19 d
 post_7e54d304-44bf-468a-9c78-d210f19c68be  2026-11-05  Vas o no vas (descartado: correo de reactivación a suscriptores inactivos, no es contenido para carrusel)
 post_946e7e1f-b1ba-473d-a8a7-85b98d471821  2026-11-10  Cómo voy a convertir $10K en $1M / Follow the Money #2 Monero (ya cubierto: carrusel hecho a mano en series/follow-the-money/2026-11-09-monero, v3 aprobado; no se duplica)
 noticia-riemann-claude  2026-11-23  Claude y la Hipótesis de Riemann (carrusel 2026-11-23-noticia-riemann-claude; pendiente de aprobación)
+noticia-panico-cuantico
