@@ -1,0 +1,36 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:'IT';font-weight:700;src:url('../../../fonts/inter-tight-latin-700-normal.woff2')}
+@font-face{font-family:'IT';font-weight:900;src:url('../../../fonts/inter-tight-latin-900-normal.woff2')}
+html,body{margin:0}*{box-sizing:border-box}
+body{width:1080px;height:1350px;position:relative;overflow:hidden;background:#152F46;font-family:'IT';color:#fff}
+#foto{position:absolute;left:0;top:0;width:1080px;height:700px;overflow:hidden;background:radial-gradient(ellipse at 15% 30%,#2a1a08 0%,#0d0a07 55%,#05101C 100%)}
+#foto .cz{position:absolute;right:-40px;top:0;width:600px;height:720px;object-fit:cover;object-position:50% 30%}
+#foto .sh{position:absolute;left:510px;top:0;width:260px;height:720px;background:linear-gradient(90deg,#0d0a07 0%,rgba(13,10,7,.6) 45%,rgba(13,10,7,0) 100%)}
+#foto .fade{position:absolute;left:0;right:0;bottom:0;height:130px;background:linear-gradient(transparent,#05101C)}
+#btc{position:absolute;left:64px;top:70px;width:110px;height:110px;filter:drop-shadow(0 0 30px rgba(247,147,26,.55))}
+#rules{position:absolute;left:64px;top:225px;display:flex;flex-direction:column;gap:6px;font-weight:900;font-size:56px;line-height:1.1;letter-spacing:-.03em}
+#rules span{color:#fff}#rules span b{color:#F7931A;text-shadow:0 0 26px rgba(247,147,26,.45)}
+#bar{position:absolute;left:0;top:700px;width:1080px;height:6px;background:#FF3B47}
+#pill{position:absolute;left:64px;top:668px;display:flex;height:64px;border-radius:6px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+#pill .l{display:flex;align-items:center;gap:12px;background:#E5484D;font-weight:900;font-size:26px;letter-spacing:.1em;padding:0 22px}
+#pill .l i{width:14px;height:14px;border-radius:50%;background:#fff;display:block;box-shadow:0 0 0 5px rgba(255,255,255,.3)}
+#pill .r{display:flex;align-items:center;background:#fff;color:#152F46;font-weight:900;font-size:26px;letter-spacing:.06em;padding:0 22px}
+#txt{position:absolute;left:64px;right:64px;top:780px;display:flex;flex-direction:column;gap:24px}
+h1{margin:0;font-weight:900;font-size:76px;line-height:.98;letter-spacing:-.025em;text-transform:uppercase}
+h1 .a{color:#4FC3F7}
+p{margin:0;font-weight:700;font-size:32px;line-height:1.25;color:#DCE6EF}
+p b{color:#fff}
+#pie{position:absolute;left:64px;bottom:52px}#pie img{width:200px}
+</style></head><body>
+<div id="foto"><img class="cz" src="cz.jpg"><div class="sh"></div>
+ <img id="btc" src="btc.png">
+ <div id="rules"><span>Sin <b>vender.</b></span><span>Sin <b>apalancamiento.</b></span><span>Solo <b>spot.</b></span></div>
+ <div class="fade"></div></div>
+<div id="bar"></div>
+<div id="pill"><span class="l"><i></i>ÚLTIMA HORA</span><span class="r">BITCOIN</span></div>
+<div id="txt">
+ <h1>CZ compra Bitcoin <span class="a">casi todos los días</span></h1>
+ <p>El fundador de Binance dice que lleva un mes acumulando, mientras BTC caía de ~$60,000 a ~$47,000 en una semana. <b>Ya se le acabaron las stablecoins.</b></p>
+</div>
+<div id="pie"><img src="../../../brand/logo-horizontal-transparente.png"></div>
+</body></html>
