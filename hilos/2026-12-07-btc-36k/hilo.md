@@ -46,7 +46,7 @@ Nadie lo sabe y ni siquiera es nuestro caso base. Pero cuando 4 indicadores dist
 
 Y si ya aguantaste la caída: no vendas en pánico.
 
-7/ El análisis completo de Isra, con el Z-Score MVRV y lo que necesita BTC para volver a subir, está en El Holder 👇
+7/ El análisis completo, con el Z-Score MVRV y lo que necesita BTC para volver a subir, está en El Holder 👇
 
 elholder.com/p/siempre-es-lo-mismo
 
