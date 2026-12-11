@@ -1,0 +1,105 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:'IT';font-weight:700;src:url('../../../fonts/inter-tight-latin-700-normal.woff2')}
+@font-face{font-family:'IT';font-weight:900;src:url('../../../fonts/inter-tight-latin-900-normal.woff2')}
+html,body{margin:0}*{box-sizing:border-box}
+body{width:1080px;height:1350px;position:relative;overflow:hidden;background:#152F46;font-family:'IT';color:#fff}
+.s{display:none;position:absolute;inset:0}
+#foto{position:absolute;left:0;top:0;width:1080px;height:700px;overflow:hidden;background:radial-gradient(ellipse at 15% 30%,#123a5c 0%,#0a1a2c 55%,#05101C 100%)}
+#foto .p{position:absolute;right:-20px;top:0;width:560px;height:760px;object-fit:cover;object-position:50% 15%}
+#foto .sh{position:absolute;left:480px;top:0;width:260px;height:720px;background:linear-gradient(90deg,#0a1a2c 0%,rgba(10,26,44,.6) 45%,rgba(10,26,44,0) 100%)}
+#foto .fade{position:absolute;left:0;right:0;bottom:0;height:130px;background:linear-gradient(transparent,#05101C)}
+#big{position:absolute;left:60px;top:150px;font-weight:900;font-size:230px;line-height:.9;letter-spacing:-.05em;color:#4FC3F7;text-shadow:0 0 60px rgba(79,195,247,.5)}
+#bigsub{position:absolute;left:66px;top:370px;font-weight:900;font-size:40px;line-height:1.15}
+#chip{position:absolute;left:66px;top:76px;display:flex;align-items:center;gap:12px;background:#fff;color:#152F46;border-radius:40px;padding:10px 22px 10px 14px;font-weight:900;font-size:28px}
+#chip i{width:30px;height:30px;border-radius:8px;background:#2E5CFF;display:block}
+#bar{position:absolute;left:0;top:700px;width:1080px;height:6px;background:#FF3B47}
+#pill{position:absolute;left:64px;top:668px;display:flex;height:64px;border-radius:6px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+#pill .l{display:flex;align-items:center;gap:12px;background:#E5484D;font-weight:900;font-size:26px;letter-spacing:.1em;padding:0 22px}
+#pill .l i{width:14px;height:14px;border-radius:50%;background:#fff;display:block;box-shadow:0 0 0 5px rgba(255,255,255,.3)}
+#pill .r{display:flex;align-items:center;background:#fff;color:#152F46;font-weight:900;font-size:26px;letter-spacing:.06em;padding:0 22px}
+#txt{position:absolute;left:64px;right:64px;top:780px;display:flex;flex-direction:column;gap:24px}
+h1{margin:0;font-weight:900;font-size:76px;line-height:.98;letter-spacing:-.025em;text-transform:uppercase}
+h1 .a{color:#4FC3F7}
+p{margin:0;font-weight:700;font-size:32px;line-height:1.25;color:#DCE6EF}
+p b{color:#fff}
+.pie{position:absolute;left:64px;bottom:52px}.pie img{width:200px}
+/* slide 2 */
+#s4{background:#0E2238}
+#s4 .k{position:absolute;left:140px;top:68px;font-weight:900;font-size:26px;letter-spacing:.14em;color:#4FC3F7}
+#s4 .meme{position:absolute;left:140px;top:118px;width:800px;height:769px;border-radius:24px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.5)}
+#s4 .meme img{width:100%;height:100%;object-fit:contain;display:block}
+#s4 .t{position:absolute;left:64px;right:64px;top:920px}
+#s4 h2{margin:0;font-weight:900;font-size:72px;line-height:1;letter-spacing:-.03em}
+#s4 h2 .a{color:#4FC3F7}
+#s4 .cta{display:inline-block;margin-top:30px;background:#4FC3F7;color:#0E2238;font-weight:900;font-size:40px;padding:20px 36px;border-radius:60px}
+#s4 .url{font-weight:700;font-size:30px;color:#DCE6EF;margin-top:16px}
+#s4 .pie{left:auto;right:64px;bottom:60px}
+
+#foto .p{position:absolute;inset:0;width:1080px;height:760px;object-fit:cover;object-position:50% 38%}
+#s1 h1{font-size:72px}
+/* s2 historia */
+.ph{position:absolute;left:0;top:0;width:1080px;height:560px;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.ph .fade{position:absolute;left:0;right:0;bottom:0;height:200px;background:linear-gradient(transparent,#152F46)}
+.k{position:absolute;left:64px;font-weight:900;font-size:26px;letter-spacing:.14em;color:#4FC3F7}
+.list{position:absolute;left:64px;right:64px;display:flex;flex-direction:column;gap:22px}
+.list div{display:flex;gap:22px;align-items:baseline;font-weight:900;font-size:40px;line-height:1.15;letter-spacing:-.01em}
+.list div i{font-style:normal;flex:0 0 150px;color:#4FC3F7;font-size:30px;letter-spacing:.02em}
+/* s3 memecoin */
+#s3 h2{position:absolute;left:64px;right:64px;top:150px;margin:0;font-weight:900;font-size:78px;line-height:1;letter-spacing:-.03em}
+#s3 h2 .a{color:#4FC3F7}
+.grid{position:absolute;left:64px;right:64px;top:340px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px}
+.c{background:#0E2238;border-radius:26px;padding:44px 32px 40px}
+.c b{display:block;font-weight:900;font-size:74px;line-height:1;letter-spacing:-.04em}
+.c span{display:block;margin-top:12px;font-weight:700;font-size:28px;line-height:1.2;color:#DCE6EF}
+.g{color:#5EE0A8;text-shadow:0 0 30px rgba(94,224,168,.4)}.r{color:#FF4D6D;text-shadow:0 0 30px rgba(255,77,109,.4)}.bl{color:#4FC3F7;text-shadow:0 0 30px rgba(79,195,247,.4)}
+.lesson{position:absolute;left:64px;right:64px;top:930px;background:#fff;color:#152F46;border-radius:22px;padding:28px 32px;font-weight:700;font-size:30px;line-height:1.25}
+.lesson b{font-weight:900}
+</style></head><body>
+<div class="s" id="s1">
+<div id="foto"><img class="p" src="cover.jpg"><div class="fade"></div></div>
+<div id="bar"></div>
+<div id="pill"><span class="l"><i></i>DESCANSA EN PAZ</span><span class="r">PUNCH · 2025–2026</span></div>
+<div id="txt">
+ <h1>Murió Punch, el monito del <span class="a">peluche de IKEA</span></h1>
+ <p>Tenía un año. Su mamá lo abandonó al nacer y <b>se fue con el mundo entero amándolo.</b></p>
+</div>
+<div class="pie"><img src="../../../brand/logo-horizontal-transparente.png"></div>
+</div>
+
+<div class="s" id="s2">
+ <div class="ph"><img src="dormido.jpg"><div class="fade"></div></div>
+ <div class="k" style="top:600px">LA HISTORIA QUE ENAMORÓ AL MUNDO</div>
+ <div class="list" style="top:660px">
+  <div><i>JUL 2025</i>Nace en un zoológico de Japón y su mamá lo abandona</div>
+  <div><i>EL PELUCHE</i>Le dan un orangután de IKEA y no lo suelta ni para dormir</div>
+  <div><i>FEB 2026</i>Se hace viral: las visitas al zoo se duplican</div>
+  <div><i>11 DIC</i>Muere en el hospital del zoológico</div>
+ </div>
+ <div class="pie"><img src="../../../brand/logo-horizontal-transparente.png"></div>
+</div>
+
+<div class="s" id="s3">
+ <div class="k" style="top:96px">Y COMO TODO LO VIRAL…</div>
+ <h2>Le hicieron una <span class="a">memecoin</span></h2>
+ <div class="grid">
+  <div class="c"><b class="g">+80,000%</b><span>subió en sus primeras semanas</span></div>
+  <div class="c"><b class="bl">+$40M</b><span>llegó a valer de market cap</span></div>
+  <div class="c"><b class="r">−99%</b><span>se desplomó cuando pasó la moda</span></div>
+  <div class="c"><b class="g">+700%</b><span>se disparó con la noticia de su muerte</span></div>
+ </div>
+ <div class="lesson"><b>¿Y esto qué significa para ti?</b> Una memecoin de noticia no vale por lo que es, sino por la atención que recibe. Cuando la atención se va, el precio también.</div>
+ <div class="pie" style="bottom:44px"><img src="../../../brand/logo-horizontal-transparente.png"></div>
+</div>
+
+<div class="s" id="s4">
+ <div class="k">MEDIOS FINANCIEROS EN 2026</div>
+ <div class="meme"><img src="meme.png"></div>
+ <div class="t"><h2>Nosotros sí te explicamos <span class="a">qué significa para ti.</span></h2>
+ <div class="cta">Suscríbete gratis · link en bio</div>
+ <div class="url">elholder.com/subscribe</div></div>
+ <div class="pie"><img src="../../../brand/logo-horizontal-transparente.png"></div>
+</div>
+<script>const n=(location.hash||'#1').slice(1);document.getElementById('s'+n).style.display='block';</script>
+
+</body></html>
