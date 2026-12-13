@@ -21,3 +21,4 @@ post_946e7e1f-b1ba-473d-a8a7-85b98d471821  2026-11-10  Cómo voy a convertir $10
 noticia-riemann-claude  2026-11-23  Claude y la Hipótesis de Riemann (carrusel 2026-11-23-noticia-riemann-claude; pendiente de aprobación)
 noticia-panico-cuantico
 noticia-punch
+noticia-halving
