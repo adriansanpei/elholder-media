@@ -22,3 +22,4 @@ noticia-riemann-claude  2026-11-23  Claude y la Hipótesis de Riemann (carrusel 
 noticia-panico-cuantico
 noticia-punch
 noticia-halving
+noticia-lula-burbuja-ia
